@@ -1,285 +1,325 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl" data-theme="dark">
 
 <head>
-
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="">
-    <meta name="author" content="TemplateMo">
-    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900&display=swap"
-        rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Fix WhatsApp Tool By Dev-Islam — تحميل أداة إصلاح الواتساب V3.0، أداة AnyDesk-Reset، شروحات الفيديو، ومحول الحروف العربية.">
+    <meta name="author" content="Dev-Islam Fawzy">
+    <title>Fix WhatsApp Tool | Dev-Islam Fawzy</title>
 
-    <title>Fix WhatsApp Tool </title>
-    <!--
-
-Lava Landing Page
-
-https://templatemo.com/tm-540-lava-landing-page
-
--->
-
-    <!-- Additional CSS Files -->
-    <link rel="stylesheet" type="text/css" href="assets/css/bootstrap.min.css">
-
-    <link rel="stylesheet" type="text/css" href="assets/css/font-awesome.css">
-
-    <link rel="stylesheet" href="assets/css/templatemo-lava.css">
-
-    <link rel="stylesheet" href="assets/css/owl-carousel.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="assets/css/style.css">
 
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('theme_v1');
+                document.documentElement.setAttribute('data-theme', saved || 'dark');
+            } catch (e) {}
+        })();
+    </script>
 </head>
 
 <body>
+    <!-- Shared Header -->
+    <header class="site-header">
+        <div class="container nav-inner">
+            <a href="index.html" class="brand">
+                <span class="brand-mark">
+                    <img src="favicon.ico" alt="Fix WhatsApp Tool Logo" width="36" height="36">
+                </span>
+                <span>Dev-Islam Fawzy</span>
+            </a>
 
-    <!-- ***** Preloader Start ***** -->
-    <div id="preloader">
-        <div class="jumper">
-            <div></div>
-            <div></div>
-            <div></div>
-        </div>
-    </div>
-    <!-- ***** Preloader End ***** -->
+            <nav class="nav-links" id="primaryNav" aria-label="التنقل الرئيسي">
+                <a href="#welcome" class="nav-link is-active">الرئيسية</a>
+                <a href="#about" class="nav-link">التحميلات</a>
+                <a href="#tutorials" class="nav-link">فيديوهات الشرح</a>
+                <a href="converter.html" class="nav-link">محول الحروف</a>
+            </nav>
 
+            <div class="nav-actions">
+                <a href="https://wa.me/201005809670" target="_blank" rel="noopener noreferrer" class="nav-whatsapp">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                    </svg>
+                    <span class="nav-whatsapp-text">ابعتلي وتساب</span>
+                </a>
 
-    <!-- ***** Header Area Start ***** -->
-    <header class="header-area header-sticky">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <nav class="main-nav">
-                        <!-- ***** Logo Start ***** -->
-                        <a href="index.html" class="logo">
-                            Dev-Islam Fawzy
-                        </a>
-                        <!-- ***** Logo End ***** -->
-                        <!-- ***** Menu Start ***** -->
-                        <ul class="nav">
-                            <li class="scroll-to-section"><a href="#welcome" class="menu-item">Home</a></li>
+                <button type="button" class="icon-btn" id="themeToggle" aria-label="تبديل المظهر" aria-pressed="true">
+                    <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                    </svg>
+                    <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="5"/>
+                        <line x1="12" y1="1" x2="12" y2="3"/>
+                        <line x1="12" y1="21" x2="12" y2="23"/>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                        <line x1="1" y1="12" x2="3" y2="12"/>
+                        <line x1="21" y1="12" x2="23" y2="12"/>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                    </svg>
+                </button>
 
-                                    <li class="scroll-to-section">
-                                        <a href="#" class="menu-item"
-   style="font-weight: 700;"
-   onclick="window.open('https://wa.me/201005809670', '_blank')">ابعتلي وتساب</a>
-
-                                    </li>
-                            
-                            <li class="scroll-to-section">
-                                <a href="#tutorials" class="menu-item">فيديوهات الشرح</a>
-                            </li>
-
-                        </ul>
-                        <a class='menu-trigger'>
-                            <span>Menu</span>
-                        </a>
-                        <!-- ***** Menu End ***** -->
-                    </nav>
-                </div>
+                <button type="button" class="icon-btn menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false" aria-controls="primaryNav">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="3" y1="12" x2="21" y2="12"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                </button>
             </div>
         </div>
     </header>
-    <!-- ***** Header Area End ***** -->
 
+    <main class="page-backdrop">
+        <!-- Hero Section -->
+        <section class="hero-section" id="welcome">
+            <div class="container hero-grid">
+                <div data-reveal>
+                    <div class="eyebrow">
+                        <span class="eyebrow-mono">V3.0</span>
+                        <span>مجموعة أدوات الصيانة والتحويل</span>
+                    </div>
 
-    <!-- ***** Welcome Area Start ***** -->
-    <div class="welcome-area" id="welcome">
+                    <h1 class="hero-title">
+                        <span class="hero-title-line" dir="ltr">Fix WhatsApp Tool</span>
+                        <span class="hero-title-line hero-title-accent" dir="ltr">By Dev-Islam</span>
+                    </h1>
 
-        <!-- ***** Header Text Start ***** -->
-        <div class="header-text">
+                    <p class="hero-subtitle">
+                        مركز موحّد لتحميل أداة إصلاح الواتساب، أداة إعادة ضبط AnyDesk، وشروحات الاستخدام خطوة بخطوة، بالإضافة إلى أداة تحويل الحروف العربية الفورية.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#about" class="btn btn-primary">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                <polyline points="7 10 12 15 17 10"/>
+                                <line x1="12" y1="15" x2="12" y2="3"/>
+                            </svg>
+                            <span>اضغط هنا للتحميل</span>
+                        </a>
+
+                        <a href="converter.html" class="btn btn-dark">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="4 7 4 4 20 4 20 7"/>
+                                <line x1="9" y1="20" x2="15" y2="20"/>
+                                <line x1="12" y1="4" x2="12" y2="20"/>
+                            </svg>
+                            <span>افتح أداة تحويل الحروف العربية</span>
+                        </a>
+
+                        <a href="https://www.mediafire.com/file/wgx010cqtuwseq7/AnyDesk-Reset.exe/file" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                            </svg>
+                            <span>تحميل AnyDesk-Reset.exe</span>
+                        </a>
+
+                        <a href="#tutorials" class="btn btn-ghost">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polygon points="5 3 19 12 5 21 5 3"/>
+                            </svg>
+                            <span>فيديوهات الشرح</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Artwork -->
+                <div class="hero-media-card" data-reveal>
+                    <div class="hero-media-frame">
+                        <img src="assets/images/w.jpg" alt="Fix WhatsApp Tool By Dev-Islam Fawzy">
+                    </div>
+                    <div class="hero-media-caption">
+                        <span class="hero-media-title">Fix WhatsApp Tool</span>
+                        <span class="hero-media-meta">V3.0 • Dev-Islam</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Downloads Section -->
+        <section class="section" id="about">
             <div class="container">
-                <div class="row">
-                    <div class="left-text col-lg-6 col-md-12 col-sm-12 col-xs-12"
-                        data-scroll-reveal="enter left move 30px over 0.6s after 0.4s">
-                        <h1> Fix WhatsApp Tool<em> By Dev-Islam </em></h1>
-
-<div style="display: flex; flex-wrap: wrap; gap: 15px; margin-top: 25px;">
-    <a href="#about" class="main-button-slider"> اضغط هنا للتحميل </a>
-
-    <a href="https://www.mediafire.com/file/wgx010cqtuwseq7/AnyDesk-Reset.exe/file" target="_blank" rel="noopener noreferrer" class="main-button-slider" style="background: linear-gradient(135deg, #10b981, #059669); font-weight: bold;">
-        ⚡ تحميل AnyDesk-Reset.exe
-    </a>
-
-    <a href="#tutorials" class="main-button-slider"> فيديوهات الشرح </a>
-
-    <a href="converter.html" style="text-decoration: none;">
-        <button style="padding: 14px 28px; font-size: 16px; background: linear-gradient(135deg, #8E2DE2, #4A00E0); color: white; border: none; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.3); cursor: pointer;">
-            🔠 افتح أداة تحويل الحروف العربية
-        </button>
-    </a>
-</div>
-
-
+                <div class="section-header" data-reveal>
+                    <div>
+                        <h2 class="section-title">روابط التحميل</h2>
+                        <p class="section-desc">اختر السيرفر أو الأداة المناسبة لتحميل أحدث إصدار</p>
                     </div>
+                </div>
+
+                <div class="cards-grid cards-grid--3">
+                    <!-- First Feature: MediaFire Download -->
+                    <article class="card" data-reveal>
+                        <div>
+                            <div class="card-top">
+                                <div class="provider-plate">
+                                    <img src="assets/images/mediafire-wordmark-1.svg" alt="MediaFire">
+                                </div>
+                                <span class="tag">V3.0</span>
+                            </div>
+                            <h3 class="card-title" style="margin-top: 18px;">تحميل من ميديا فاير V3.0</h3>
+                            <p class="card-text">ملف التثبيت الكامل لأداة Fix WhatsApp Tool بصيغة EXE.</p>
+                        </div>
+
+                        <a href="https://www.mediafire.com/file/l6ginwzmwv1xaw2/Fix+WhatsApp+Tool+Setup.exe/file" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">
+                            <span>Download Now</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                                <polyline points="15 3 21 3 21 9"/>
+                                <line x1="10" y1="14" x2="21" y2="3"/>
+                            </svg>
+                        </a>
+                    </article>
+
+                    <!-- Second Feature: Google Drive Download -->
+                    <article class="card" data-reveal>
+                        <div>
+                            <div class="card-top">
+                                <div class="provider-plate">
+                                    <img src="assets/images/Google_Drive_Logo_64px.png" alt="Google Drive">
+                                </div>
+                                <span class="tag">V3.0</span>
+                            </div>
+                            <h3 class="card-title" style="margin-top: 18px;">تحميل من جوجل درايف V3.0</h3>
+                            <p class="card-text">رابط بديل لتحميل ملف التثبيت Fix WhatsApp Tool Setup V3.0.</p>
+                        </div>
+
+                        <a href="https://www.mediafire.com/file/l6ginwzmwv1xaw2/Fix+WhatsApp+Tool+Setup.exe/file" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-block">
+                            <span>Download Now</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                                <polyline points="15 3 21 3 21 9"/>
+                                <line x1="10" y1="14" x2="21" y2="3"/>
+                            </svg>
+                        </a>
+                    </article>
+
+                    <!-- Third Feature: Direct AnyDesk-Reset.exe Download -->
+                    <article class="card" data-reveal>
+                        <div>
+                            <div class="card-top">
+                                <div class="icon-plate" aria-hidden="true">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                                    </svg>
+                                </div>
+                                <span class="tag">EXE</span>
+                            </div>
+                            <h3 class="card-title" style="margin-top: 18px;">تحميل AnyDesk-Reset.exe</h3>
+                            <p class="card-text">أداة سريعة لإعادة ضبط إعدادات ومعرّف AnyDesk بضغطة واحدة.</p>
+                        </div>
+
+                        <a href="https://www.mediafire.com/file/wgx010cqtuwseq7/AnyDesk-Reset.exe/file" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">
+                            <span>تحميل من ميديا فاير</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                                <polyline points="15 3 21 3 21 9"/>
+                                <line x1="10" y1="14" x2="21" y2="3"/>
+                            </svg>
+                        </a>
+                    </article>
                 </div>
             </div>
-        </div>
-        <!-- ***** Header Text End ***** -->
-    </div>
+        </section>
 
-
-
-
-    <!-- ***** Welcome Area End ***** -->
-
-    <section class="section" id="about">
-        <div class="container">
-            <div class="row">
-                <!-- First Feature: MediaFire Download -->
-                <div class="col-lg-4 col-md-6 col-sm-12 col-xs-12 d-flex justify-content-center align-items-center"
-                    data-scroll-reveal="enter left move 30px over 0.6s after 0.4s">
-                    <div class="features-item text-center">
-                        <div class="features-icon">
-                            <h2>01</h2>
-                            <img src="assets/images/mediafire-wordmark-1.svg" alt="">
-                            <h4> V 2.1 تحميل من ميديا فاير </h4>
-                            <a href="https://www.mediafire.com/file/m7ly0qltm38kw70/Setup%20Tool%20%20V2.1.rar" class="main-button" target="_blank" rel="noopener noreferrer">
-                               Download Now
-                            </a>
-                        </div>
+        <!-- Video Tutorials Section -->
+        <section class="section" id="tutorials">
+            <div class="container">
+                <div class="section-header" data-reveal>
+                    <div>
+                        <h2 class="section-title">فيديوهات الشرح</h2>
+                        <p class="section-desc">شاهد الفيديوهات التعليمية لاستخدام الأداة بشكل صحيح</p>
                     </div>
                 </div>
-                <!-- Second Feature: Google Drive Download -->
-                <div class="col-lg-4 col-md-6 col-sm-12 col-xs-12 d-flex justify-content-center align-items-center"
-                    data-scroll-reveal="enter bottom move 30px over 0.6s after 0.4s">
-                    <div class="features-item text-center">
-                        <div class="features-icon">
-                            <h2>02</h2>
-                            <img src="assets/images/Google_Drive_Logo_64px.png" alt="">
-                            <h4> V 2.1 تحميل من جوجل درايف</h4>
-                            <a href="https://www.mediafire.com/file/m7ly0qltm38kw70/Setup%20Tool%20%20V2.1.rar" class="main-button" target="_blank" rel="noopener noreferrer">
-                                Download Now
-                            </a>
+
+                <div class="cards-grid cards-grid--2">
+                    <!-- WhatsApp Tool Tutorial Video -->
+                    <article class="card video-card" data-reveal>
+                        <div>
+                            <div class="card-top">
+                                <div class="icon-plate" aria-hidden="true">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="2" y="4" width="20" height="16" rx="3"/>
+                                        <polygon points="10 8 16 12 10 16 10 8"/>
+                                    </svg>
+                                </div>
+                                <span class="video-meta">YouTube</span>
+                            </div>
+                            <h3 class="card-title" style="margin-top: 18px;">شرح أداة إصلاح الواتساب</h3>
+                            <p class="card-text">تعلم كيفية استخدام الأداة لإصلاح مشاكل الواتساب خطوة بخطوة.</p>
                         </div>
-                    </div>
-                </div>
-                <!-- Third Feature: Direct AnyDesk-Reset.exe Download -->
-                <div class="col-lg-4 col-md-6 col-sm-12 col-xs-12 d-flex justify-content-center align-items-center"
-                    data-scroll-reveal="enter right move 30px over 0.6s after 0.4s">
-                    <div class="features-item text-center">
-                        <div class="features-icon">
-                            <h2>03</h2>
-                            <div style="font-size: 40px; margin-bottom: 15px;">⚡</div>
-                            <h4> تحميل AnyDesk-Reset.exe </h4>
-                            <a href="https://www.mediafire.com/file/wgx010cqtuwseq7/AnyDesk-Reset.exe/file" target="_blank" rel="noopener noreferrer" class="main-button" style="background: #10b981;">
-                               تحميل من ميديا فاير
-                            </a>
+
+                        <button type="button" onclick="openVideo('whatsapp-tutorial')" class="btn btn-secondary btn-block">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polygon points="5 3 19 12 5 21 5 3"/>
+                            </svg>
+                            <span>شاهد الفيديو</span>
+                        </button>
+                    </article>
+
+                    <!-- Ad Removal Tutorial Video -->
+                    <article class="card video-card" data-reveal>
+                        <div>
+                            <div class="card-top">
+                                <div class="icon-plate icon-plate--info" aria-hidden="true">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                                        <polygon points="10 8 15 11.5 10 15 10 8"/>
+                                    </svg>
+                                </div>
+                                <span class="video-meta">YouTube</span>
+                            </div>
+                            <h3 class="card-title" style="margin-top: 18px;">شرح إزالة الإعلانات</h3>
+                            <p class="card-text">تعلم كيفية إزالة الإعلانات من الواتساب بأمان وسهولة.</p>
                         </div>
-                    </div>
+
+                        <button type="button" onclick="openVideo('ad-removal-tutorial')" class="btn btn-secondary btn-block">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polygon points="5 3 19 12 5 21 5 3"/>
+                            </svg>
+                            <span>شاهد الفيديو</span>
+                        </button>
+                    </article>
                 </div>
             </div>
-            
-            <!-- Video Tutorials Section -->
-            <div class="row" id="tutorials" style="margin-top: 50px;">
-                <div class="col-lg-12">
-                    <div class="section-heading text-center">
-                        <h2>📹 فيديوهات الشرح</h2>
-                        <p>شاهد الفيديوهات التعليمية لاستخدام الأداة بشكل صحيح</p>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="row">
-                <!-- WhatsApp Tool Tutorial Video -->
-                <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12 d-flex justify-content-center align-items-center"
-                    data-scroll-reveal="enter left move 30px over 0.6s after 0.4s">
-                    <div class="features-item text-center" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 15px; padding: 30px; margin: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
-                        <div class="features-icon">
-                            <h2 style="color: white;">🎥</h2>
-                            <h4 style="color: white; margin-bottom: 20px;">شرح أداة إصلاح الواتساب</h4>
-                            <p style="color: white; margin-bottom: 25px;">تعلم كيفية استخدام الأداة لإصلاح مشاكل الواتساب</p>
-                            <button onclick="openVideo('whatsapp-tutorial')" style="
-                                padding: 15px 30px; 
-                                font-size: 16px; 
-                                background: linear-gradient(135deg, #ff6b6b, #ee5a24); 
-                                color: white; 
-                                border: none; 
-                                border-radius: 25px; 
-                                box-shadow: 0 5px 15px rgba(0,0,0,0.3); 
-                                cursor: pointer;
-                                transition: all 0.3s ease;
-                            " onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
-                                ▶️ شاهد الفيديو
-                            </button>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Ad Removal Tutorial Video -->
-                <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12 d-flex justify-content-center align-items-center"
-                    data-scroll-reveal="enter right move 30px over 0.6s after 0.4s">
-                    <div class="features-item text-center" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); border-radius: 15px; padding: 30px; margin: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
-                        <div class="features-icon">
-                            <h2 style="color: white;">🎬</h2>
-                            <h4 style="color: white; margin-bottom: 20px;">شرح إزالة الإعلانات</h4>
-                            <p style="color: white; margin-bottom: 25px;">تعلم كيفية إزالة الإعلانات من الواتساب</p>
-                            <button onclick="openVideo('ad-removal-tutorial')" style="
-                                padding: 15px 30px; 
-                                font-size: 16px; 
-                                background: linear-gradient(135deg, #4facfe, #00f2fe); 
-                                color: white; 
-                                border: none; 
-                                border-radius: 25px; 
-                                box-shadow: 0 5px 15px rgba(0,0,0,0.3); 
-                                cursor: pointer;
-                                transition: all 0.3s ease;
-                            " onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
-                                ▶️ شاهد الفيديو
-                            </button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    
+        </section>
+    </main>
 
-
-
-    <!-- ***** Footer Start ***** -->
-    <footer id="contact-us" style="margin:0; padding:0;">
-        <div class="container" style="margin:0; padding:0;">
-            <div class="row" style="margin:0; padding:0;">
-                <div class="col-lg-12" style="margin:0; padding:0;">
-                    <div class="sub-footer" style="margin:0; padding:0;">
-                        <p style="display: flex; justify-content: center; align-items: center; text-align: center; font-size: 15px; color: #fff; font-weight: bold; letter-spacing: 0.5px; margin:0; padding:0; height: 40px;">Copyright © Dev-Islam Fawzy Abduallh +201005809670</p>
-                    </div>
-                </div>
+    <!-- Shared Footer -->
+    <footer class="site-footer" id="contact-us">
+        <div class="container footer-inner">
+            <p class="footer-copy">Copyright © Dev-Islam Fawzy Abduallh +201005809670</p>
+            <div class="footer-links">
+                <a href="#about">التحميلات</a>
+                <a href="#tutorials">الشروحات</a>
+                <a href="converter.html">محول الحروف</a>
+                <a href="https://wa.me/201005809670" target="_blank" rel="noopener noreferrer">واتساب</a>
             </div>
         </div>
     </footer>
-    <!-- ***** Footer End ***** -->
 
-    <!-- jQuery -->
-    <script src="assets/js/jquery-2.1.0.min.js"></script>
-
-    <!-- Bootstrap -->
-    <script src="assets/js/popper.js"></script>
-    <script src="assets/js/bootstrap.min.js"></script>
-
-    <!-- Plugins -->
-    <script src="assets/js/owl-carousel.js"></script>
-    <script src="assets/js/scrollreveal.min.js"></script>
-    <script src="assets/js/waypoints.min.js"></script>
-    <script src="assets/js/jquery.counterup.min.js"></script>
-    <script src="assets/js/imgfix.min.js"></script>
-
-    <!-- Global Init -->
     <script src="assets/js/custom.js"></script>
 
     <!-- Video Tutorial Functions -->
     <script>
         function openVideo(videoType) {
             let videoUrl = '';
-            
+
             if (videoType === 'whatsapp-tutorial') {
                 videoUrl = 'https://youtu.be/mhGa8CbexYA';
             } else if (videoType === 'ad-removal-tutorial') {
                 videoUrl = 'https://youtu.be/-w_IZ7zONuU';
             }
-            
+
             if (videoUrl) {
                 window.open(videoUrl, '_blank', 'width=800,height=600');
             } else {
@@ -287,7 +327,6 @@ https://templatemo.com/tm-540-lava-landing-page
             }
         }
     </script>
-
 </body>
 
 </html>
